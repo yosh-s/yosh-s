@@ -74,7 +74,7 @@
   </a>
 
   <a href="https://www.ni.com/en.html" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/National_Instruments_logo_2020.svg/768px-National_Instruments_logo_2020.svg.png?20221204184351" alt="labview" width="40" height="40"/>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/43/National_Instruments_logo_2020.svg" alt="labview" width="40" height="40"/>
   </a>
 </p>
 
